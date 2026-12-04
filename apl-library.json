@@ -1,0 +1,20 @@
+{
+  "name": "splunk_handler",
+  "package": "splunk-handler",
+  "version": "1.0.0",
+  "title": "مكتبة splunk_handler — مكتبة splunk_handler للغة APL للغة APL",
+  "description": "مكتبة splunk_handler للغة APL. كلمات عربية للغة APL تلف حزمة splunk_handler.",
+  "entry": "splunk_handler_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "splunk-handler"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "splunk_handler"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-splunk_handler"
+}
